@@ -1,1 +1,2 @@
 # VectorArtifact
+This artifact was made for my Open Source Dev class. It shows off an elementary understanding of C++ in the context of game development to show how I was going to close my knowledge gaps before contributing to the Godot game engine.
